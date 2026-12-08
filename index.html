@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sanskriti ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Background -->
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Music -->
+    <audio id="birthdayMusic" loop>
+        <source src="music.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Button -->
+    <button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+        🎵 Play Music
+    </button>
+
+    <!-- Welcome Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-text">A SPECIAL DAY FOR A SPECIAL SOUL</p>
+
+            <h1>Happy Birthday</h1>
+
+            <h2>Sanskriti ❤️</h2>
+
+            <p class="hero-message">
+                Today is all about celebrating YOU.
+                Your smile, your dreams and your beautiful journey.
+            </p>
+
+            <button class="main-btn" onclick="openSurprise()">
+                Open Your Surprise 🎁
+            </button>
+
+        </div>
+
+        <div class="scroll-text">Scroll Down ↓</div>
+
+    </section>
+
+
+    <!-- Birthday Message -->
+    <section class="message-section" id="message">
+
+        <p class="section-label">A LITTLE MESSAGE FOR YOU</p>
+
+        <h2>Dear Sanskriti 💌</h2>
+
+        <div class="message-card">
+
+            <p>
+                Happy Birthday to the most wonderful girl!
+                May your life always be filled with love,
+                happiness, confidence and endless opportunities.
+            </p>
+
+            <p>
+                Never stop dreaming. Never stop smiling.
+                Keep shining and remember that you are
+                special, beautiful and capable of amazing things.
+            </p>
+
+            <p class="signature">
+                With lots of love, from YOU to YOU ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Photo Gallery -->
+    <section class="gallery-section" id="gallery">
+
+        <p class="section-label">YOUR BEAUTIFUL MEMORIES</p>
+
+        <h2>Little Moments, Big Memories 📸</h2>
+
+        <div class="gallery">
+
+            <div class="photo">
+                <img src="photos/photo.1.jpg" alt="Sanskriti memory 1">
+                <p>Beautiful Moments ✨</p>
+            </div>
+
+            <div class="photo">
+                <img src="photos/photo.2.jpg" alt="Sanskriti memory 2">
+                <p>Happy Memories 💗</p>
+            </div>
+
+            <div class="photo">
+                <img src="photos/photo.3.jpg" alt="Sanskriti memory 3">
+                <p>Keep Smiling 🌸</p>
+            </div>
+
+            <div class="photo">
+                <img src="photos/photo.4.jpg" alt="Sanskriti memory 4">
+                <p>Forever Special 🦋</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Birthday Cake -->
+    <section class="cake-section">
+
+        <p class="section-label">MAKE A WISH</p>
+
+        <h2>A Cake Just For You 🎂</h2>
+
+        <div class="cake-area">
+
+            <div class="flame" id="flame">🔥</div>
+
+            <div class="candle">🕯️</div>
+
+            <div class="cake">
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+            </div>
+
+        </div>
+
+        <p class="cake-message" id="cakeMessage">
+            Close your eyes and make a beautiful wish!
+        </p>
+
+        <button class="main-btn" onclick="blowCandles()">
+            Blow the Candles 🕯️
+        </button>
+
+    </section>
+
+
+    <!-- Final Surprise -->
+    <section class="final-section">
+
+        <h2>One Last Thing, Sanskriti ❤️</h2>
+
+        <p>
+            This is your reminder that you deserve
+            all the happiness in the world.
+        </p>
+
+        <button class="main-btn" onclick="finalSurprise()">
+            Click for Magic ✨
+        </button>
+
+        <h1 id="finalMessage"></h1>
+
+    </section>
+
+
+    <footer>
+        Made with ❤️ specially for Sanskriti
+        <p>Keep shining, Birthday Girl! 🌸</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
