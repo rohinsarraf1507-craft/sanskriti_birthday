@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>Sanskriti's Birthday Invitation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+:root{--gold:#e7c779;--gold2:#b78b3b;--black:#0d0d0f;--cream:#fff4d6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#292116 0,#111 48%,#080808 100%);color:#fff;font-family:Montserrat,Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#f1d48a 1px,transparent 1px);background-size:38px 38px}
+.wrap{width:min(920px,92%);margin:auto;padding:36px 0 60px;position:relative}
+.card{position:relative;text-align:center;border:1px solid rgba(231,199,121,.58);border-radius:24px;padding:clamp(28px,6vw,66px) clamp(18px,5vw,58px);background:linear-gradient(145deg,rgba(30,27,23,.97),rgba(9,9,10,.97));box-shadow:0 0 50px rgba(198,151,65,.13),inset 0 0 35px rgba(231,199,121,.045);overflow:hidden}
+.card:before,.card:after{content:"✦";position:absolute;color:var(--gold);font-size:30px;opacity:.75}
+.card:before{top:22px;left:24px}.card:after{bottom:22px;right:24px}
+.kicker{letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:11px;font-weight:600}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(54px,10vw,100px);line-height:.95;margin:25px 0 8px;color:var(--gold);font-weight:600;text-shadow:0 4px 30px rgba(231,199,121,.18)}
+.name{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,7vw,65px);color:#fff4d6;font-style:italic;margin:8px 0 24px}
+.rule{width:100px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:26px auto}
+.intro{max-width:570px;margin:0 auto;color:#e9e1d1;line-height:1.9;font-size:14px}
+.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:650px;margin:32px auto}
+.detail{border:1px solid rgba(231,199,121,.35);border-radius:14px;padding:18px 12px;background:rgba(255,255,255,.025)}
+.detail .label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:9px}
+.detail .value{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;color:#fff4d6}
+.address{grid-column:1/-1}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:26px auto}
+.timebox{min-width:68px;padding:12px 10px;border-radius:12px;border:1px solid rgba(231,199,121,.3);background:#171512}
+.timebox strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;color:var(--gold)}
+.timebox span{font-size:9px;letter-spacing:.16em;color:#c9c0ae;text-transform:uppercase}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+button,.btn{border:1px solid var(--gold);border-radius:999px;padding:13px 22px;background:linear-gradient(135deg,#e7c779,#a8792c);color:#17120a;text-decoration:none;font:600 11px Montserrat,Arial;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:.2s}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #b78b3b44}
+.btn.secondary,button.secondary{background:transparent;color:var(--gold)}
+.note{font-family:"Cormorant Garamond",Georgia,serif;color:#e8d7ad;font-size:23px;font-style:italic;margin:35px 0 4px}
+footer{color:#8e826d;text-align:center;font-size:10px;letter-spacing:.12em;margin-top:22px}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#e7c779;color:#15110a;padding:11px 18px;border-radius:30px;font-size:12px;display:none;z-index:5}
+.spark{position:fixed;top:-20px;z-index:4;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:560px){.details{grid-template-columns:1fr}.address{grid-column:auto}.card{padding-top:48px}.kicker{letter-spacing:.2em}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="card">
+  <div class="kicker">A night of sparkle • laughter • memories</div>
+  <h1>You're Invited</h1>
+  <div class="name">Sanskriti's Birthday</div>
+  <div class="rule"></div>
+  <p class="intro">Some moments become memories, and some celebrations become unforgettable. I'd love for you to be part of my special day. Come celebrate, laugh, and make beautiful memories with me!</p>
+  <div class="details">
+    <div class="detail"><div class="label">Date</div><div class="value">Wednesday<br>09 December 2026</div></div>
+    <div class="detail"><div class="label">Time</div><div class="value">7:00 PM onwards</div></div>
+    <div class="detail address"><div class="label">Venue</div><div class="value">Dream Valley Enchante<br>H-6, 1804</div></div>
+  </div>
+  <div class="kicker">The celebration begins in</div>
+  <div class="countdown" aria-label="Countdown">
+    <div class="timebox"><strong id="days">--</strong><span>Days</span></div>
+    <div class="timebox"><strong id="hours">--</strong><span>Hours</span></div>
+    <div class="timebox"><strong id="minutes">--</strong><span>Minutes</span></div>
+    <div class="timebox"><strong id="seconds">--</strong><span>Seconds</span></div>
+  </div>
+  <div class="actions">
+    <button id="yesBtn">Yes, I'll be there ✨</button>
+    <button class="secondary" id="copyBtn">Copy invitation</button>
+    <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dream%20Valley%20Enchante%20H-6%201804">Open Maps</a>
+  </div>
+  <div class="note">Your presence is the best present.</div>
+  <div class="rule"></div>
+  <div class="kicker">With love, Sanskriti ♡</div>
+</section>
+<footer>BLACK & GOLD • A LITTLE GLAMOUR, A LOT OF LOVE</footer>
+</main>
+<div id="toast" role="status"></div>
+<script>
+const eventDate = new Date(2026, 11, 9, 19, 0, 0); // 9 Dec 2026, 7:00 PM local time
+const $ = id => document.getElementById(id);
+function updateCountdown(){
+  let diff = eventDate.getTime() - Date.now();
+  if(diff <= 0){ $("days").textContent="00";$("hours").textContent="00";$("minutes").textContent="00";$("seconds").textContent="00";return; }
+  const d=Math.floor(diff/86400000); diff%=86400000;
+  const h=Math.floor(diff/3600000); diff%=3600000;
+  const m=Math.floor(diff/60000); const s=Math.floor((diff%60000)/1000);
+  $("days").textContent=String(d).padStart(2,"0");
+  $("hours").textContent=String(h).padStart(2,"0");
+  $("minutes").textContent=String(m).padStart(2,"0");
+  $("seconds").textContent=String(s).padStart(2,"0");
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+function toast(msg){const t=$("toast");t.textContent=msg;t.style.display="block";setTimeout(()=>t.style.display="none",2600)}
+const invitation="You're invited to Sanskriti's Birthday! 9 December 2026, 7:00 PM onwards. Venue: Dream Valley Enchante, H-6, 1804.";
+$("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(invitation);toast("Invitation details copied!");}catch(e){toast(invitation)}});
+$("yesBtn").addEventListener("click",async()=>{const msg="Hi Sanskriti! I'd love to attend your birthday celebration on 9 December 2026 at 7:00 PM. 🎉";try{await navigator.clipboard.writeText(msg);toast("RSVP message copied — send it to Sanskriti on WhatsApp!");}catch(e){toast("RSVP: "+msg)}});
+function confetti(){
+ const symbols=["✦","✧","❖","★","✺"];
+ for(let i=0;i<38;i++){
+  const el=document.createElement("span");el.className="spark";el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+"vw";el.style.color=["#e7c779","#fff0bd","#b78b3b"][i%3];
+  el.style.fontSize=(10+Math.random()*18)+"px";el.style.animationDuration=(3+Math.random()*4)+"s";
+  document.body.appendChild(el);setTimeout(()=>el.remove(),7500);
+ }
+}
+setTimeout(confetti,400);setInterval(confetti,9000);
+</script>
+</body>
+</html>
